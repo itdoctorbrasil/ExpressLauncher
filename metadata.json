@@ -1,0 +1,6 @@
+{
+  "name": "Express Launcher",
+  "description": "Launcher Android TV com 3 temas, publicidade com cache, ativação por hardware ID e Painel SaaS integrado para revendedores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

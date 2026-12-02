@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Express Launcher</string>
+    <string name="launcher_not_activated_message">Seu dispositivo não está ativado, entre em contato com o suporte e informe este ID de ativação</string>
+    <string name="launcher_expired_message">Sua assinatura expirou na verificação do servidor. Entre em contato com o suporte informando este ID de ativação</string>
+    <string name="launcher_suspended_message">Este dispositivo está suspenso pelo administrador. Entre em contato com o suporte informando este ID de ativação</string>
+    <string name="launcher_configure_wifi">Configurar Wi-Fi</string>
+    <string name="launcher_check_now">Verificar Agora</string>
+    <string name="launcher_open_panel">Painel SaaS</string>
+    <string name="launcher_theme_title">Escolher Tema do Launcher</string>
+    <string name="launcher_theme_1">Tema 1</string>
+    <string name="launcher_theme_2">Tema 2</string>
+    <string name="launcher_theme_3">Tema 3</string>
+    <string name="launcher_notifications_title">Notificações</string>
+    <string name="launcher_favorites_title">Aplicativos Favoritos</string>
+    <string name="launcher_all_apps_title">Grade de Aplicativos</string>
+    <string name="panel_login_header">Painel</string>
+    <string name="panel_login_title">Entrar na sua Conta</string>
+    <string name="panel_login_email">E-mail</string>
+    <string name="panel_login_password">Senha</string>
+    <string name="panel_login_submit">Entrar no Painel</string>
+    <string name="panel_nav_overview">Visão Geral</string>
+    <string name="panel_nav_clients">Gerenciar Clientes</string>
+    <string name="panel_nav_backgrounds">Plano de Fundo</string>
+    <string name="panel_nav_ads">Publicidade</string>
+    <string name="panel_nav_app_grid">Grade de Apps</string>
+    <string name="panel_nav_layouts">Layout</string>
+    <string name="panel_nav_logo">Logo</string>
+    <string name="panel_nav_download">Baixar Launcher</string>
+    <string name="panel_register_client_title">Cadastrar novo cliente</string>
+    <string name="panel_action_save">Salvar</string>
+    <string name="panel_action_save_layout">Salvar Layout</string>
+    <string name="panel_download_copy">Copiar link de download</string>
+    <string name="panel_download_browser">Baixar pelo navegador</string>
+</resources>
